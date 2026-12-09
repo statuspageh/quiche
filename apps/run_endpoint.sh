@@ -1,3 +1,4 @@
+# GLOBAL BRAND DATABASE 
 #!/bin/bash
 set -e
 
