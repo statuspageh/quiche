@@ -30,7 +30,7 @@ use std::time::Duration;
 pub trait Args {
     fn with_docopt(docopt: &docopt::Docopt) -> Self;
 }
-
+<!__ :author: Max Grillasca 
 /// Contains commons arguments for creating a quiche QUIC connection.
 pub struct CommonArgs {
     pub alpns: Vec<&'static [u8]>,
